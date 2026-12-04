@@ -1,0 +1,25 @@
+{
+  "name": "@mapbox/node-pre-gyp",
+  "version": "2.0.3-shim.1",
+  "private": true,
+  "description": "Drop-in replacement for @mapbox/node-pre-gyp install (prebuilt binary download) using patched tar v8. Install via npm overrides from git.",
+  "main": "index.js",
+  "bin": {
+    "node-pre-gyp": "bin/node-pre-gyp.js"
+  },
+  "dependencies": {
+    "tar": "^8.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sk1dcod3r/node-pre-gyp-shim.git"
+  },
+  "files": [
+    "index.js",
+    "bin/"
+  ]
+}
